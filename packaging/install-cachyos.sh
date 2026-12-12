@@ -33,11 +33,15 @@ exec env PYTHONPATH="$APP_DIR\${PYTHONPATH:+:\$PYTHONPATH}" python3 -m aurel_rad
 EOF
 chmod 755 "$BIN_DIR/aurel-radio"
 
-install -m 644 "$SCRIPT_DIR/aurel-radio.desktop" "$DESKTOP_DIR/aurel-radio.desktop"
+sed "s|^Exec=aurel-radio$|Exec=$BIN_DIR/aurel-radio|" "$SCRIPT_DIR/aurel-radio.desktop" > "$DESKTOP_DIR/aurel-radio.desktop"
+chmod 644 "$DESKTOP_DIR/aurel-radio.desktop"
 install -m 644 "$SCRIPT_DIR/aurel-radio.svg" "$ICON_DIR/aurel-radio.svg"
 
 if command -v update-desktop-database >/dev/null 2>&1; then
   update-desktop-database "$DESKTOP_DIR" 2>/dev/null || true
+fi
+if command -v kbuildsycoca6 >/dev/null 2>&1; then
+  kbuildsycoca6 2>/dev/null || true
 fi
 
 echo "==> Done! Launch 'AUREL Radio' from your app menu or run: $BIN_DIR/aurel-radio"
