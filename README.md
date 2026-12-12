@@ -10,29 +10,40 @@ A lightweight, retro-styled internet radio player for Linux built with **Python*
 - **Custom Stations & Favorites:** Add any `http://` or `https://` stream URL and star your favorites. Saved locally in `~/.config/aurel-radio/stations.json`.
 - **Zero Pip Dependencies:** Runs purely on standard system packages.
 
-## Installation on CachyOS / Arch Linux
+## Installation
 
-### Option 1: Quick Install Script
+### Prebuilt Packages (GitHub Releases)
+Download the latest release package from [GitHub Releases](https://github.com/Morfarhagen/aurel-radio/releases):
+- **CachyOS / Arch Linux:** `sudo pacman -U aurel-radio-*-any.pkg.tar.zst`
+- **Ubuntu / Debian / Mint:** `sudo apt install ./aurel-radio_*_all.deb`
+- **Fedora:** `sudo dnf install ./aurel-radio-*.noarch.rpm`
+
+### CachyOS / Arch Linux from Source
+
+#### Option 1: Quick Install Script
 ```bash
 git clone https://github.com/Morfarhagen/aurel-radio.git
 cd aurel-radio
 ./packaging/install-cachyos.sh
 ```
 
-### Option 2: Arch / CachyOS `PKGBUILD`
+#### Option 2: Arch / CachyOS `PKGBUILD`
 ```bash
 git clone https://github.com/Morfarhagen/aurel-radio.git
 cd aurel-radio/packaging
 makepkg -si
 ```
 
-### Option 3: Run directly from source
+#### Option 3: Run directly from source
 ```bash
-sudo pacman -S --needed python python-gobject gtk4 gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly gst-libav
+sudo pacman -S --needed python python-gobject python-cairo gtk4 gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly gst-libav
 git clone https://github.com/Morfarhagen/aurel-radio.git
 cd aurel-radio
 python3 -m aurel_radio
 ```
+
+### Flatpak (Local Build / Flathub)
+See [packaging/flatpak/README.md](packaging/flatpak/README.md) for building locally with `flatpak-builder` or submitting to Flathub (`no.morfarhagen.AurelRadio`).
 
 ## Keyboard Shortcuts
 - `Space` — Play / Pause

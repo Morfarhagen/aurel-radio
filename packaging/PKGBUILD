@@ -37,6 +37,8 @@ EOF
     "${pkgdir}/usr/share/applications/aurel-radio.desktop"
   install -Dm644 "${root}/packaging/aurel-radio.svg" \
     "${pkgdir}/usr/share/icons/hicolor/scalable/apps/aurel-radio.svg"
+  install -Dm644 "${root}/packaging/no.morfarhagen.AurelRadio.metainfo.xml" \
+    "${pkgdir}/usr/share/metainfo/no.morfarhagen.AurelRadio.metainfo.xml"
   install -Dm644 "${root}/LICENSE" \
     "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
 }

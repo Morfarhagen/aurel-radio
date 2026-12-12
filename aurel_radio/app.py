@@ -561,7 +561,7 @@ class AurelRadioWindow(Gtk.ApplicationWindow):
 class AurelRadioApp(Gtk.Application):
     def __init__(self) -> None:
         super().__init__(
-            application_id="labs.morfarhagen.aurel-radio",
+            application_id="no.morfarhagen.AurelRadio",
             flags=Gio.ApplicationFlags.FLAGS_NONE,
         )
 
