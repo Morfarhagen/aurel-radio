@@ -24,6 +24,12 @@
   <url type="homepage">https://morfarhagen.no/downloads/#linux-heading</url>
   <url type="bugtracker">https://github.com/Morfarhagen/aurel-radio/issues</url>
   <url type="vcs-browser">https://github.com/Morfarhagen/aurel-radio</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>AUREL Radio on Linux with the Studio Amber illuminated FM tuner</caption>
+      <image>https://raw.githubusercontent.com/Morfarhagen/aurel-radio/main/screenshots/main.png</image>
+    </screenshot>
+  </screenshots>
   <content_rating type="oars-1.1" />
   <provides>
     <binary>aurel-radio</binary>
