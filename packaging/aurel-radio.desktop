@@ -7,4 +7,4 @@ Icon=aurel-radio
 Terminal=false
 Categories=AudioVideo;Audio;Player;
 Keywords=radio;stream;internet radio;fm;tuner;nrk;aurel;
-StartupWMClass=labs.morfarhagen.aurel-radio
+StartupWMClass=no.morfarhagen.AurelRadio

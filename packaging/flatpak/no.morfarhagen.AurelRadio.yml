@@ -1,0 +1,30 @@
+app-id: no.morfarhagen.AurelRadio
+runtime: org.gnome.Platform
+runtime-version: '48'
+sdk: org.gnome.Sdk
+command: aurel-radio
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --socket=pulseaudio
+  - --share=network
+
+modules:
+  - name: aurel-radio
+    buildsystem: simple
+    build-commands:
+      - install -d /app/lib/aurel-radio/aurel_radio
+      - cp -a aurel_radio/* /app/lib/aurel-radio/aurel_radio/
+      - |
+        cat <<'EOF' > /app/bin/aurel-radio
+        #!/usr/bin/env bash
+        exec env PYTHONPATH="/app/lib/aurel-radio${PYTHONPATH:+:$PYTHONPATH}" python3 -m aurel_radio "$@"
+        EOF
+      - chmod 755 /app/bin/aurel-radio
+      - sed 's|^Icon=aurel-radio$|Icon=no.morfarhagen.AurelRadio|' packaging/aurel-radio.desktop > /app/share/applications/no.morfarhagen.AurelRadio.desktop
+      - install -Dm644 packaging/aurel-radio.svg /app/share/icons/hicolor/scalable/apps/no.morfarhagen.AurelRadio.svg
+      - install -Dm644 packaging/no.morfarhagen.AurelRadio.metainfo.xml /app/share/metainfo/no.morfarhagen.AurelRadio.metainfo.xml
+    sources:
+      - type: dir
+        path: ../..

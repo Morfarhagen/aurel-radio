@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>no.morfarhagen.AurelRadio</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>AUREL Radio</name>
+  <summary>Retro Studio Amber internet radio player for Linux</summary>
+  <developer id="no.morfarhagen">
+    <name>Morfarhagen Labs</name>
+  </developer>
+  <description>
+    <p>
+      AUREL Radio is a lightweight, retro-styled internet radio player for Linux built with
+      GTK4, Cairo, and GStreamer in the Studio Amber hi-fi aesthetic.
+    </p>
+    <ul>
+      <li>Illuminated analog 88–108 MHz FM tuner with animated tuning needle, ON AIR lamp, STEREO LED, signal meter, and rotary tuning knob</li>
+      <li>Native GStreamer audio streaming (AAC, MP3, FLAC, Ogg Opus/Vorbis, HLS) with live ICY track metadata</li>
+      <li>Curated Norwegian and international starter stations (NRK, Radio Paradise, SomaFM, FIP, Jazz24)</li>
+      <li>Global station search via the open Radio Browser API plus custom stream URLs and favorites</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">no.morfarhagen.AurelRadio.desktop</launchable>
+  <url type="homepage">https://morfarhagen.no/downloads/#linux-heading</url>
+  <url type="bugtracker">https://github.com/Morfarhagen/aurel-radio/issues</url>
+  <url type="vcs-browser">https://github.com/Morfarhagen/aurel-radio</url>
+  <content_rating type="oars-1.1" />
+  <provides>
+    <binary>aurel-radio</binary>
+  </provides>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Player</category>
+  </categories>
+  <keywords>
+    <keyword>radio</keyword>
+    <keyword>internet radio</keyword>
+    <keyword>stream</keyword>
+    <keyword>tuner</keyword>
+    <keyword>fm</keyword>
+    <keyword>nrk</keyword>
+  </keywords>
+  <releases>
+    <release version="0.1.0" date="2026-12-12">
+      <description>
+        <p>Initial Linux release featuring the Studio Amber analog FM tuner, GStreamer streaming, live ICY metadata, Radio Browser search, and custom station management.</p>
+      </description>
+    </release>
+  </releases>
+</component>
