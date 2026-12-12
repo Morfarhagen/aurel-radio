@@ -1,0 +1,42 @@
+# Maintainer: Morfarhagen Labs
+pkgname=aurel-radio
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Lightweight retro Studio Amber internet radio player for Linux (GTK4 + GStreamer)"
+arch=('any')
+url="https://github.com/Morfarhagen/aurel-radio"
+license=('MIT')
+depends=(
+  'python'
+  'python-gobject'
+  'python-cairo'
+  'gtk4'
+  'gstreamer'
+  'gst-plugins-base'
+  'gst-plugins-good'
+  'gst-plugins-bad'
+  'gst-plugins-ugly'
+  'gst-libav'
+)
+source=()
+
+package() {
+  local root="${startdir}/.."
+
+  install -d "${pkgdir}/usr/lib/aurel-radio/aurel_radio"
+  cp -a "${root}/aurel_radio/"* "${pkgdir}/usr/lib/aurel-radio/aurel_radio/"
+
+  install -d "${pkgdir}/usr/bin"
+  cat <<'EOF' > "${pkgdir}/usr/bin/aurel-radio"
+#!/usr/bin/env bash
+exec env PYTHONPATH="/usr/lib/aurel-radio${PYTHONPATH:+:$PYTHONPATH}" python3 -m aurel_radio "$@"
+EOF
+  chmod 755 "${pkgdir}/usr/bin/aurel-radio"
+
+  install -Dm644 "${root}/packaging/aurel-radio.desktop" \
+    "${pkgdir}/usr/share/applications/aurel-radio.desktop"
+  install -Dm644 "${root}/packaging/aurel-radio.svg" \
+    "${pkgdir}/usr/share/icons/hicolor/scalable/apps/aurel-radio.svg"
+  install -Dm644 "${root}/LICENSE" \
+    "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+}

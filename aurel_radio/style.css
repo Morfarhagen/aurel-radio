@@ -1,0 +1,186 @@
+/* Studio Amber dark theme for AUREL Radio (GTK4) */
+
+window {
+    background-color: #11100F;
+    color: #F5EFE6;
+}
+
+headerbar {
+    background-color: #141311;
+    border-bottom: 1px solid rgba(255, 242, 224, 0.08);
+    color: #F5EFE6;
+    box-shadow: none;
+}
+
+.aurel-brand {
+    font-family: monospace;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #E89B3D;
+}
+
+.aurel-transport {
+    background-color: #1B1917;
+    border: 1px solid rgba(255, 242, 224, 0.09);
+    border-radius: 12px;
+    padding: 10px 14px;
+}
+
+.aurel-play-btn {
+    background-color: #E89B3D;
+    color: #1C1208;
+    border-radius: 999px;
+    min-width: 42px;
+    min-height: 42px;
+    border: none;
+    box-shadow: 0 2px 10px rgba(232, 155, 61, 0.28);
+}
+
+.aurel-play-btn:hover {
+    background-color: #F2AA4C;
+}
+
+.aurel-icon-btn {
+    background-color: transparent;
+    color: #B0A89E;
+    border: none;
+    border-radius: 8px;
+    min-width: 34px;
+    min-height: 34px;
+}
+
+.aurel-icon-btn:hover {
+    background-color: rgba(255, 242, 224, 0.07);
+    color: #F5EFE6;
+}
+
+.aurel-icon-btn.active {
+    color: #E89B3D;
+}
+
+.aurel-tab-btn {
+    background-color: #191716;
+    color: #B0A89E;
+    border: 1px solid rgba(255, 242, 224, 0.09);
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-weight: 600;
+}
+
+.aurel-tab-btn.active {
+    background-color: #E89B3D;
+    color: #1C1208;
+    border-color: #E89B3D;
+}
+
+.aurel-add-btn {
+    background-color: rgba(232, 155, 61, 0.14);
+    color: #E89B3D;
+    border: 1px solid rgba(232, 155, 61, 0.35);
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-weight: 600;
+}
+
+.aurel-add-btn:hover {
+    background-color: rgba(232, 155, 61, 0.22);
+}
+
+.aurel-chip {
+    background-color: #191716;
+    color: #B0A89E;
+    border: 1px solid rgba(255, 242, 224, 0.09);
+    border-radius: 7px;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+.aurel-chip:hover {
+    background-color: #252220;
+    color: #F5EFE6;
+}
+
+.aurel-station-row {
+    background-color: #191716;
+    border: 1px solid rgba(255, 242, 224, 0.08);
+    border-radius: 10px;
+    padding: 8px 12px;
+}
+
+.aurel-station-row:hover {
+    background-color: #23201E;
+}
+
+.aurel-station-row.playing {
+    border-color: rgba(232, 155, 61, 0.55);
+}
+
+.aurel-station-name {
+    font-weight: 600;
+    font-size: 14px;
+    color: #F5EFE6;
+}
+
+.aurel-station-name.playing {
+    color: #E89B3D;
+}
+
+.aurel-station-sub {
+    font-size: 12px;
+    color: #9E968C;
+}
+
+.aurel-live-pill {
+    background-color: #C7382E;
+    color: #FFFFFF;
+    font-family: monospace;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 4px;
+    padding: 2px 6px;
+}
+
+.aurel-format-pill {
+    background-color: rgba(0, 0, 0, 0.28);
+    color: #8A8278;
+    font-family: monospace;
+    font-size: 11px;
+    border-radius: 5px;
+    padding: 3px 7px;
+}
+
+.aurel-muted {
+    color: #9E968C;
+    font-size: 13px;
+}
+
+.aurel-error {
+    color: #E05A50;
+    font-size: 12px;
+}
+
+entry {
+    background-color: #191716;
+    color: #F5EFE6;
+    border: 1px solid rgba(255, 242, 224, 0.12);
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+scale trough {
+    background-color: #2B2724;
+    border-radius: 999px;
+    min-height: 4px;
+}
+
+scale highlight {
+    background-color: #E89B3D;
+    border-radius: 999px;
+}
+
+scale slider {
+    background-color: #F5EFE6;
+    border-radius: 999px;
+    min-width: 12px;
+    min-height: 12px;
+}
