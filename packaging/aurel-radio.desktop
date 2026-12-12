@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=AUREL Radio
+Comment=Retro Studio Amber internet radio player for Linux
+Exec=aurel-radio
+Icon=aurel-radio
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=radio;stream;internet radio;fm;tuner;nrk;aurel;
+StartupWMClass=labs.morfarhagen.aurel-radio
