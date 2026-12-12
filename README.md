@@ -2,6 +2,8 @@
 
 A lightweight, retro-styled internet radio player for Linux built with **Python**, **GTK4**, **Cairo**, and **GStreamer** — designed by **Morfarhagen Labs** in the **Studio Amber** hi-fi aesthetic.
 
+![AUREL Radio running on CachyOS](screenshots/main.png)
+
 ## Features
 - **Illuminated Analog FM Tuner (`FT-1`):** Backlit `88–108 MHz` frequency dial, smoothly gliding crimson tuning needle, `ON AIR` lamp, `STEREO` LED, signal strength meter, live ICY track title readout, and tactile rotary tuning knob.
 - **Native Linux Audio (GStreamer + PipeWire):** Plays AAC, MP3, FLAC, Ogg Opus/Vorbis, and HLS streams natively, including live ICY stream metadata and `.m3u`/`.pls` playlist resolution.
